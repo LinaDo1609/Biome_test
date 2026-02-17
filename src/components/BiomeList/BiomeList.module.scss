@@ -1,0 +1,21 @@
+.biome-list{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    &__table{
+        width: 100%;
+        border-collapse: collapse;
+        
+    }
+
+    &__char {
+        text-align: left;
+        font-weight: 600;
+        font-size: 18px;
+        color: #6b7280;
+        padding: 14px 16px;
+        border-bottom: 2px solid #c2b224;
+    }
+  
+}

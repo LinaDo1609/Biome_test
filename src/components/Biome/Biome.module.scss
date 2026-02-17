@@ -1,0 +1,12 @@
+.biome{
+    &__main {
+            display: flex;
+            flex-direction: column;
+            background-color: #f0e6918a;
+            height: 100vh;
+            border-radius: 6px;
+            box-shadow: 5px 2px 18px -2px rgba(0, 0, 0, 0.77);
+            padding: 20px;
+            gap: 10px
+        }
+}
